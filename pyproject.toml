@@ -1,0 +1,10 @@
+[project]
+name = "my-library"
+version = "1.0.0"
+description = "Wooden-shelf library and book reader"
+requires-python = ">=3.10"
+dependencies = ["flet==0.28.3", "pymupdf"]
+
+[tool.flet]
+product = "My Library"
+org = "com.anurag.library"
